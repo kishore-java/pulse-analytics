@@ -1,0 +1,117 @@
+Pulse Analytics Dashboard — Complete Roadmap
+Goal: Build a portfolio-quality, full-stack dashboard in phases, starting with a simple working frontend and gradually adding production-level features.
+01
+
+Phase 1 — Basic Dashboard
+Current phase
+Estimated: 6–8 hours
+
+Stack: React, TypeScript, Vite, Recharts, Lucide React.
+- Set up the project and folder structure.
+- Build sidebar, header and responsive layout.
+- Create KPI cards and charts.
+- Add a transactions table with mock data.
+- Implement search, sorting, filters and pagination.
+- Add basic loading, empty and error states.
+- Push code to GitHub and deploy the frontend.
+Deliverable: A working dashboard with a live demo URL.
+
+
+
+02
+
+Phase 2 — Backend and Database
+Estimated: 5–7 hours
+
+Stack: Node.js, Express, PostgreSQL.
+- Create the backend project and REST APIs.
+- Design database tables and seed sample records.
+- Implement CRUD operations.
+- Add request validation and consistent API errors.
+- Replace mock frontend data with real API responses.
+Deliverable: A dashboard backed by a persistent database.
+
+
+
+03
+
+Phase 3 — Authentication and State
+Estimated: 3–5 hours
+
+Stack: JWT, Redux Toolkit, RTK Query.
+- Implement registration and login.
+- Hash passwords and protect API routes.
+- Handle authentication expiry and logout.
+- Manage shared dashboard state.
+- Add API caching and invalidation.
+Deliverable: An authenticated dashboard with structured state management.
+
+
+
+04
+
+Phase 4 — Real-Time Features
+Estimated: 2–3 hours
+
+Stack: Socket.IO.
+- Connect frontend and backend through WebSockets.
+- Broadcast dashboard metric or transaction updates.
+- Update the UI without refreshing.
+- Handle disconnects and reconnections.
+Deliverable: Live dashboard updates from the server.
+
+
+
+05
+
+Phase 5 — Quality and Performance
+Estimated: 4–6 hours
+- Jest and React Testing Library for frontend tests.
+- Supertest for API tests.
+- Error boundaries and robust loading/error states.
+- Responsive layout and keyboard accessibility.
+- WCAG AA checks for contrast, labels and focus.
+- Lighthouse audits and performance improvements.
+Deliverable: A tested, accessible and optimized application. Aim for Lighthouse scores of 90+ and verify them on the production build.
+
+
+
+06
+
+Phase 6 — Production and Portfolio
+Estimated: 3–4 hours
+- Deploy the frontend and backend.
+- Configure production database, environment variables and CORS.
+- Verify authentication, APIs and WebSockets in production.
+- Write a detailed GitHub README.
+- Build your personal portfolio website.
+- Link the project demo, repository, screenshots and resume.
+Deliverable: Two public URLs: your portfolio and your project.
+
+
+
+Technology stack summary
+Layer	Technology
+Frontend	React + TypeScript + Vite
+Styling	Tailwind CSS
+Charts and icons	Recharts + Lucide React
+State and API caching	Redux Toolkit + RTK Query
+Backend	Node.js + Express
+Database	PostgreSQL
+Authentication	JWT
+Real-time	Socket.IO
+Testing	Jest + React Testing Library + Supertest
+Quality	Lighthouse + accessibility checks
+Deployment	Vercel for frontend; a compatible backend host and managed PostgreSQL
+
+Timeline
+Milestone	Estimated effort
+Phase 1 — Basic dashboard	6–8 hours
+Phases 2–4 — Full-stack features	10–15 hours
+Phase 5 — Quality and performance	4–6 hours
+Phase 6 — Deployment and portfolio	3–4 hours
+Total	23–33 hours
+
+These are estimates, not guarantees. Since you're learning as you build, allow extra time for debugging and deployment.
+
+Our rule: finish and verify each phase before moving to the next. We'll start with Phase 1, get the dashboard working, and then extend the same project without unnecessary rewrites.
